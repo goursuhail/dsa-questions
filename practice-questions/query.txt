@@ -1,0 +1,126 @@
+TOP 30 MUST-DO CODING QUESTIONS (Interview Gold)
+🟦 ARRAY & TWO POINTERS (1–6)
+
+Two Sum
+
+Remove Duplicates from Sorted Array
+
+Move Zeroes to End
+
+Merge Two Sorted Arrays
+
+Container With Most Water
+
+Maximum Subarray (Kadane’s Algorithm)
+
+🟩 SLIDING WINDOW (7–11)
+
+Maximum Sum Subarray of Size K
+
+Longest Substring Without Repeating Characters
+
+Minimum Window Substring
+
+Longest Repeating Character Replacement
+
+Permutation in String
+
+🟨 STRING & HASH MAP (12–17)
+
+Valid Anagram
+
+Group Anagrams
+
+Ransom Note
+
+First Non-Repeating Character
+
+Longest Palindrome That Can Be Built
+
+Word Formation From Characters ⭐ (your question)
+
+🟥 STACK (18–21)
+
+Valid Parentheses
+
+Min Stack
+
+Next Greater Element
+
+Daily Temperatures
+
+🟪 LINKED LIST (22–24)
+
+Reverse Linked List
+
+Detect Cycle in Linked List
+
+Merge Two Sorted Lists
+
+🟫 TREE / BFS / DFS (25–27)
+
+Maximum Depth of Binary Tree
+
+Level Order Traversal
+
+Lowest Common Ancestor
+
+⬛ RECURSION / BACKTRACKING (28–29)
+
+Generate All Subsets (Power Set)
+
+Permutations of a String
+
+🟧 JAVASCRIPT-SPECIFIC (30)
+
+Print 1 to N With Increasing Delay (setTimeout closure problem)
+
+🧠 WHY THESE 30?
+
+Interviewers reuse them because they test:
+
+Core data structures
+
+Optimization
+
+Edge-case thinking
+
+JS fundamentals
+
+Communication skills
+
+If you master these, random questions feel familiar.
+
+🎯 What Interviewers Ask After You Solve
+
+Be ready for:
+
+Time & space complexity
+
+Edge cases
+
+Optimization
+
+Real-world extension
+
+📌 One-Line Memory Hack
+
+“Arrays → Window → HashMap → Stack → List → Tree → Recursion → JS async”
+
+🚀 How to Practice (Best Strategy)
+
+Write without autocomplete
+
+Explain while coding
+
+Optimize after first solution
+
+Practice variants
+
+🔥 Bonus (Highly Asked Variants)
+
+Two Sum → return indices / all pairs
+
+Anagram → group / longest
+
+Stack → monotonic stack
