@@ -1,0 +1,33 @@
+// Find subarray with sum 0
+// [3,9,3,4,-7,6,3,2]
+// output - [3, 4, -7]
+
+// function subArray(arr) {
+//   for (let i=0; i<arr.length; i++) {
+//     let sum = 0;
+//     for (let j=i; j<arr.length; j++) {
+//       sum += arr[j]
+//       if (sum == 0) {
+//         return arr.slice(i, j+1)
+//       }
+//     }
+//   }
+// }
+
+function subArray(arr) {
+  let sum = 0;
+  let map = new Map();
+  for (let i=0; i<arr.length; i++) {
+    sum += arr[i];
+    if (sum == 0) {
+      return arr.slice(0, i+1)
+    }
+    if (map.has(sum)) {
+      return arr.slice(map.get(sum) + 1, i + 1)
+    }
+    map.set(sum, i)
+  }
+  return -1;
+}
+const input = [3,9,3,4,-7,6,3,2];
+console.log(subArray(input))
